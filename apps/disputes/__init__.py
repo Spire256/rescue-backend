@@ -1,0 +1,1 @@
+"""RESCUE Platform - App Module"""
